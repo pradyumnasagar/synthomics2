@@ -108,9 +108,11 @@ section_header("⚙️ Sonification Settings")
 
 set_cols = st.columns(3)
 with set_cols[0]:
+    t_opt = list(TIMBRE_PROFILES.keys())
+    t_ix = t_opt.index('synth') if 'synth' in t_opt else 0
     timbre = st.selectbox("Instrument / Timbre",
-                          list(TIMBRE_PROFILES.keys()),
-                          index=0)
+                          t_opt,
+                          index=t_ix)
 with set_cols[1]:
     art_style = st.selectbox("Art Style",
                              list(ART_STYLES.keys()),
