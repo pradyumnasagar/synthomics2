@@ -1,0 +1,25 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# venv
+venv/
+.venv/
+
+# streamlit
+.streamlit/
+
+# outputs
+output/
+outputs/
+data/
+*.wav
+*.mid
+*.midi
+*.png
+
+# OS
+.DS_Store
+Thumbs.db
